@@ -13,8 +13,13 @@
    - 詳細
    - 確認観点
 
-## Markdownファイル作成時のルール
+## ドキュメント作成のルール
+
+- 日本語の内容を出力する際は、meisekiを利用して、文章を遂行すること
+
+### Markdownファイル作成時のルール
 
 - markdownファイルの最初に目次を記載すること
 - 以下のスタイルガイドに従うこと
    - https://google.github.io/styleguide/docguide/style.html
+

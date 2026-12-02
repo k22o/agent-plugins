@@ -26,4 +26,17 @@ $ sudo apt install jq
 ```
 $ claude mcp add --transport http context7 https://mcp.context7.com/mcp
 $ claude mcp add chrome-devtools -- npx -y chrome-devtools-mcp@latest
+$ claude mcp add playwright npx @playwright/mcp@latest
+```
+
+### skillのインストール
+
+※ このレポジトリを使う場合は、apm installで解決されるので不要
+
+- https://github.com/addyosmani/agent-skills
+- https://github.com/bamboo-nova/meiseki
+
+```
+npx skills add https://github.com/bamboo-nova/meiseki --skill meiseki
+npx skills add addyosmani/agent-skills
 ```

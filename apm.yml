@@ -5,6 +5,11 @@ license: UNLICENSED
 dependencies:
   apm:
     - ./code-review
+    # Addy Osmani の Agent Skills
+    - git: https://github.com/addyosmani/agent-skills.git
+    # Meiseki の明晰化 Skill
+    - git: https://github.com/bamboo-nova/meiseki.git
+      path: .agents/skills/meiseki    
   mcp:
     - name: context7
       registry: false
@@ -17,6 +22,13 @@ dependencies:
       args:
         - -y
         - chrome-devtools-mcp@latest
+    - name: playwright
+      registry: false
+      transport: stdio
+      command: npx
+      args:
+        - -y
+        - "@playwright/mcp@latest"        
 marketplace:
   owner:
     name: k22o
